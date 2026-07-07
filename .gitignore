@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+outputs/
+static/*.zip
+static/*.tmp
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local legacy and migration notes; not part of the deployed application.
+app_legacy_actor_graph.py
+README_DATA_FINAL_V3.md
+README_TAMPILAN_V2.md
+ROMBAKAN_REPLY_GRAPH.md
+
+# Research archives kept locally; the dashboard uses the balanced capped3 edges.
+data/interactions/*_detail_*.csv
+data/interactions/*_source_summary_*.csv
+data/interactions/*_edges_final_*.csv
+data/sample_threads_reply_edges.csv

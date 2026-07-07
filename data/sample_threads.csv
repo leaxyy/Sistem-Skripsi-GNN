@@ -1,0 +1,11 @@
+postId,authorUsername,text,postedAt,replyToUsername,quotedPostAuthor,mentions,likeCount,replyCount,repostCount
+t001,fajar,"Pembahasan radikalisme bersama @gina dan @hadi",2026-01-02T09:00:00Z,,,"[""gina"",""hadi""]",10,2,1
+t002,gina,"Tanggapan radikalisme untuk @fajar",2026-01-02T09:06:00Z,fajar,,"[""fajar""]",7,3,0
+t003,hadi,"Mengutip kajian radikalisme dari @gina",2026-01-02T09:12:00Z,,gina,"[""gina""]",13,1,3
+t004,intan,"Diskusi radikalisme ini terkait argumen @hadi",2026-01-02T09:18:00Z,hadi,,"[""hadi""]",9,2,1
+t005,joko,"Perspektif radikalisme untuk @intan",2026-01-02T09:24:00Z,intan,,"[""intan""]",6,1,0
+t006,fajar,"Membalas isu radikalisme kepada @joko",2026-01-02T09:30:00Z,joko,,"[""joko""]",8,1,1
+t007,gina,"Catatan radikalisme menyebut @intan dan @joko",2026-01-02T09:36:00Z,,,"[""intan"",""joko""]",5,0,0
+t008,hadi,"Balasan radikalisme kepada @fajar",2026-01-02T09:42:00Z,fajar,,"[""fajar""]",12,2,2
+t009,intan,"Mengutip analisis radikalisme dari @gina",2026-01-02T09:48:00Z,,gina,"[""gina""]",11,1,2
+t010,joko,"Kesimpulan radikalisme untuk @hadi",2026-01-02T09:54:00Z,hadi,,"[""hadi""]",7,1,0

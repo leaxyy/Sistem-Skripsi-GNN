@@ -1,0 +1,11 @@
+id,authorUsername,text,createdAt,inReplyToUserName,retweetedUser,mentions,likeCount,replyCount,retweetCount
+x001,andi,"Diskusi radikalisme perlu berbasis data bersama @budi dan @citra",2026-01-01T08:00:00Z,,,"[""budi"",""citra""]",12,3,2
+x002,budi,"Saya menanggapi pembahasan radikalisme dari @andi",2026-01-01T08:05:00Z,andi,,"[""andi""]",8,2,1
+x003,citra,"Membagikan kembali kajian radikalisme dari @andi",2026-01-01T08:10:00Z,,andi,"[""andi""]",15,1,4
+x004,dedi,"Perspektif radikalisme ini menjawab pendapat @budi",2026-01-01T08:15:00Z,budi,,"[""budi""]",6,2,0
+x005,andi,"Balasan tentang radikalisme untuk @dedi",2026-01-01T08:20:00Z,dedi,,"[""dedi""]",5,1,0
+x006,eka,"Data radikalisme dari @andi perlu dibandingkan",2026-01-01T08:25:00Z,,,"[""andi""]",9,0,1
+x007,budi,"Repost informasi radikalisme milik @eka",2026-01-01T08:30:00Z,,eka,"[""eka""]",7,1,2
+x008,citra,"Menjawab analisis radikalisme dari @budi",2026-01-01T08:35:00Z,budi,,"[""budi""]",11,2,1
+x009,dedi,"Catatan radikalisme untuk @citra dan @eka",2026-01-01T08:40:00Z,,,"[""citra"",""eka""]",4,0,0
+x010,eka,"Balasan akhir isu radikalisme kepada @citra",2026-01-01T08:45:00Z,citra,,"[""citra""]",10,1,1
